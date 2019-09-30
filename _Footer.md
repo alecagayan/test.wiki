@@ -1,1 +1,1 @@
-Visit https://agayan.com for some cool projects of mine!
+Visit agayan.com for some cool projects of mine!
